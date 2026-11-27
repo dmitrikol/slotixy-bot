@@ -1,0 +1,32 @@
+# Секреты и локальные данные
+.env
+*.db
+*.sqlite
+*.sqlite3
+
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Логи и выгрузки
+*.log
+bot_out.log
+bot_err.log
+*.xlsx
+*.xls
+
+# Редакторы и ОС
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
